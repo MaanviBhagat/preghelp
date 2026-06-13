@@ -1,0 +1,77 @@
+
+    /* General styling */
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f8f8f8;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Header styling */
+    .header {
+        background-color: #3498db;
+        color: #fff;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Yoga section styling */
+    .yoga-section {
+        background-color: #fff;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        max-width: 800px;
+    }
+    .yoga-section h2 {
+        margin-bottom: 20px;
+        font-size: 24px;
+        color: #333;
+    }
+    .yoga-section p {
+        margin-bottom: 15px;
+        line-height: 1.5;
+    }
+    .yoga-video-container {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .yoga-video {
+        display: inline-block;
+        margin-right: 10px;
+    }
+    .yoga-video iframe {
+        width: 320px;
+        height: 180px;
+        border: none;
+    }
+    .tips-list {
+        margin-bottom: 20px;
+    }
+    .tips-list ul {
+        list-style-type: disc;
+        padding-left: 20px;
+    }
+    .benefits-list {
+        margin-bottom: 20px;
+    }
+    .benefits-list ul {
+        list-style-type: disc;
+        padding-left: 20px;
+    }
+    .meditation-container {
+        text-align: center;
+    }
+    .meditation-button {
+        padding: 10px 20px;
+        background-color: #3498db;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+    .meditation-button:hover {
+        background-color: #2980b9;
+    }

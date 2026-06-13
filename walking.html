@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pregnancy Walk Tracker</title>
+<link rel="stylesheet" href="walking.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Pregnancy Walk Tracker</h1>
+    </div>
+    <div class="walk-tracker">
+        <h2>Track Your Daily Steps</h2>
+        <label for="stepsInput">Enter Steps for Today:</label>
+        <input type="number" id="stepsInput">
+        <button onclick="addSteps()">Add Steps</button>
+        <div class="progress-bar">
+            <div class="progress-bar-inner" id="progressBar" style="width: 0;"></div>
+        </div>
+        <div class="goal-container">
+            <span>Goal: <span id="stepGoal">5000</span> steps</span>
+            <button onclick="setGoal()">Set Goal</button>
+        </div>
+    </div>
+
+    <script src="walking.js"></script>
+</body>
+</html>
